@@ -1,0 +1,9 @@
+1. Implement a function to check if two strings are anagrams (ex - listen, silent)
+
+var str1 = 'a gentleman';
+var str2 = 'elegant man';
+
+var str1sorted = str1.split('').sort();
+var str2sorted = str2.split('').sort();
+
+console.log(str1sorted.join('').trim() === str2sorted.join('').trim())
